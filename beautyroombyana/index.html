@@ -1,0 +1,1069 @@
+
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Beauty Room by Ana | Brisbane Beauty Studio</title>
+
+    <meta name="description" content="Welcome to The Beauty Room by Ana. Discover personalised beauty treatments in a relaxing home studio in Brisbane. Enquire today to book your appointment.">
+
+    <meta name="theme-color" content="#f8f5f0">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Google Analytics: Replace G-XXXXXXXXXX with client's Measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+
+    <style>
+        /* =========================
+           GLOBAL STYLES
+        ========================= */
+
+        :root {
+            --cream: #f8f5f0;
+            --white: #ffffff;
+            --taupe: #9c8879;
+            --dark: #443b35;
+            --text: #71675f;
+            --blush: #e9d9d0;
+            --light: #eee8e1;
+            --serif: 'Playfair Display', serif;
+            --sans: 'DM Sans', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--sans);
+            background: var(--cream);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 11px;
+            color: var(--taupe);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--serif);
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: clamp(32px, 4vw, 46px);
+            margin-bottom: 20px;
+        }
+
+        .section-intro {
+            max-width: 570px;
+            margin: 0 auto;
+            color: var(--text);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--dark);
+            color: var(--white);
+            padding: 14px 30px;
+            font-size: 11px;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            transition: 0.3s ease;
+            border: 1px solid var(--dark);
+            cursor: pointer;
+            font-family: var(--sans);
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--dark);
+        }
+
+        .btn-light {
+            background: transparent;
+            color: var(--dark);
+        }
+
+        .btn-light:hover {
+            background: var(--dark);
+            color: var(--white);
+        }
+
+        /* =========================
+           NAVIGATION
+        ========================= */
+
+        header {
+            background: var(--cream);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(156,136,121,0.18);
+        }
+
+        .navbar {
+            min-height: 85px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-family: var(--serif);
+            font-size: 24px;
+            letter-spacing: 0.5px;
+        }
+
+        .logo span {
+            display: block;
+            font-family: var(--sans);
+            font-size: 9px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--taupe);
+            text-align: center;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text);
+            transition: 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--taupe);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 26px;
+            cursor: pointer;
+            color: var(--dark);
+        }
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 620px;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(248,245,240,0.97) 0%,
+                    rgba(248,245,240,0.90) 43%,
+                    rgba(248,245,240,0.05) 100%
+                ),
+                url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1800&q=85');
+
+            background-size: cover;
+            background-position: center 38%;
+        }
+
+        .hero-content {
+            max-width: 570px;
+            padding: 100px 0;
+        }
+
+        .hero h1 {
+            font-size: clamp(48px, 6vw, 76px);
+            margin-bottom: 22px;
+        }
+
+        .hero h1 em {
+            color: var(--taupe);
+            font-weight: 400;
+        }
+
+        .hero p {
+            color: var(--text);
+            max-width: 430px;
+            margin-bottom: 32px;
+            font-size: 15px;
+        }
+
+        /* =========================
+           ABOUT
+        ========================= */
+
+        .about {
+            padding: 110px 0;
+            background: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 85px;
+            align-items: center;
+        }
+
+        .about-image {
+            height: 490px;
+            width: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .about-content p {
+            color: var(--text);
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .signature {
+            font-family: var(--serif);
+            font-size: 27px;
+            font-style: italic;
+            color: var(--taupe);
+            margin-top: 25px;
+        }
+
+        /* =========================
+           SERVICES
+        ========================= */
+
+        .services {
+            padding: 110px 0;
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            max-width: 850px;
+            margin: 55px auto 0;
+            text-align: left;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 27px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--blush);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .service-card h3 {
+            font-size: 21px;
+            margin-bottom: 5px;
+        }
+
+        .service-card p {
+            font-size: 12px;
+            color: var(--text);
+        }
+
+        .price {
+            font-family: var(--serif);
+            font-size: 23px;
+            white-space: nowrap;
+            margin-left: 15px;
+            color: var(--taupe);
+        }
+
+        .services-note {
+            font-size: 12px;
+            color: var(--text);
+            margin-top: 30px;
+        }
+
+        /* =========================
+           SOCIAL MEDIA
+        ========================= */
+
+        .social {
+            background: var(--blush);
+            padding: 90px 0;
+            text-align: center;
+        }
+
+        .social p {
+            max-width: 520px;
+            margin: 0 auto 28px;
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            border: 1px solid var(--taupe);
+            padding: 13px 27px;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            transition: 0.3s;
+        }
+
+        .social-link:hover {
+            background: var(--dark);
+            border-color: var(--dark);
+            color: var(--white);
+        }
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        .contact {
+            padding: 110px 0;
+            background: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 85px;
+            align-items: start;
+        }
+
+        .contact-info p {
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .contact-detail {
+            margin-bottom: 22px;
+        }
+
+        .contact-detail strong {
+            display: block;
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            color: var(--taupe);
+        }
+
+        .contact-detail span,
+        .contact-detail a {
+            font-size: 14px;
+            color: var(--text);
+        }
+
+        .contact-form {
+            background: var(--cream);
+            padding: 38px;
+        }
+
+        .contact-form h3 {
+            font-size: 27px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 7px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px 14px;
+            border: 1px solid #e3dbd3;
+            background: var(--white);
+            font-family: var(--sans);
+            font-size: 13px;
+            color: var(--dark);
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--taupe);
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-message {
+            font-size: 13px;
+            margin-top: 15px;
+            color: var(--text);
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-family: var(--serif);
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        footer p {
+            font-size: 11px;
+            color: #c9bdb4;
+            letter-spacing: 1px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.15);
+            margin-top: 28px;
+            padding-top: 22px;
+        }
+
+        /* =========================
+           RESPONSIVE DESIGN
+        ========================= */
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                min-height: 75px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 75px;
+                left: 0;
+                width: 100%;
+                background: var(--cream);
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                padding: 10px 5% 20px;
+                border-bottom: 1px solid var(--light);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links li a {
+                display: block;
+                padding: 13px 0;
+            }
+
+            .hero {
+                min-height: 560px;
+                background-position: 60% center;
+                background-image:
+                    linear-gradient(
+                        90deg,
+                        rgba(248,245,240,0.96),
+                        rgba(248,245,240,0.72)
+                    ),
+                    url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1200&q=85');
+            }
+
+            .hero-content {
+                padding: 75px 0;
+            }
+
+            .about,
+            .services,
+            .contact {
+                padding: 75px 0;
+            }
+
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .about-image {
+                height: 380px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+                margin-top: 35px;
+            }
+
+            .social {
+                padding: 75px 0;
+            }
+
+            .contact-form {
+                padding: 25px;
+            }
+        }
+
+        @media (max-width: 400px) {
+
+            .logo {
+                font-size: 21px;
+            }
+
+            .hero h1 {
+                font-size: 45px;
+            }
+
+            .service-card {
+                padding: 22px 18px;
+            }
+
+            .price {
+                font-size: 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER / NAVIGATION
+    ========================= -->
+
+    <header>
+        <div class="container navbar">
+
+            <a href="#home" class="logo">
+                The Beauty Room
+                <span>by Ana</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Treatments</a></li>
+                <li><a href="#social">Follow Along</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </div>
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================= -->
+
+    <section class="hero" id="home">
+
+        <div class="container">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    Welcome to The Beauty Room
+                </div>
+
+                <h1>
+                    A little time<br>
+                    <em>for you.</em>
+                </h1>
+
+                <p>
+                    Beautiful treatments, personalised care
+                    and a little time to relax. Discover your
+                    own little beauty escape with Ana.
+                </p>
+
+                <a href="#contact"
+                   class="btn"
+                   data-track="hero_booking">
+                    Book an appointment
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT SECTION
+    ========================= -->
+
+    <section class="about" id="about">
+
+        <div class="container about-grid">
+
+            <div>
+                <img
+                    src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1000&q=85"
+                    alt="Beautiful and relaxing beauty treatment room"
+                    class="about-image"
+                    loading="lazy">
+            </div>
+
+            <div class="about-content">
+
+                <div class="eyebrow">Get to know me</div>
+
+                <h2>A little about me</h2>
+
+                <p>
+                    Hi, I'm Ana! Welcome to my little beauty space.
+                    I'm passionate about helping women feel
+                    confident, relaxed and beautiful.
+                </p>
+
+                <p>
+                    My home studio offers a welcoming and
+                    comfortable environment where you can
+                    take a moment for yourself and enjoy
+                    personalised beauty treatments.
+                </p>
+
+                <p>
+                    Whether you're visiting for your regular
+                    beauty appointment or trying something
+                    new, I'd love to welcome you.
+                </p>
+
+                <div class="signature">
+                    Ana x
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SERVICES & PRICING
+    ========================= -->
+
+    <section class="services" id="services">
+
+        <div class="container">
+
+            <div class="eyebrow">A little something for you</div>
+
+            <h2>My treatments</h2>
+
+            <p class="section-intro">
+                A selection of treatments designed to help
+                you look and feel your best.
+            </p>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div>
+                        <h3>Brow Shape</h3>
+                        <p>Beautifully shaped brows</p>
+                    </div>
+                    <div class="price">$25</div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <h3>Brow Tint & Shape</h3>
+                        <p>Defined and perfectly shaped brows</p>
+                    </div>
+                    <div class="price">$40</div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <h3>Lash Lift</h3>
+                        <p>A natural-looking lifted finish</p>
+                    </div>
+                    <div class="price">$75</div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <h3>Lash Lift & Tint</h3>
+                        <p>Lifted lashes with added definition</p>
+                    </div>
+                    <div class="price">$90</div>
+                </div>
+
+            </div>
+
+            <p class="services-note">
+                Have a question about a treatment?
+                Get in touch and I'd be happy to help.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SOCIAL MEDIA SECTION
+    ========================= -->
+
+    <section class="social" id="social">
+
+        <div class="container">
+
+            <div class="eyebrow">Let's stay connected</div>
+
+            <h2>Follow along</h2>
+
+            <p>
+                Want to see my latest treatments, beauty
+                inspiration and updates? Follow me on social
+                media to see what I've been up to.
+            </p>
+
+            <div class="social-links">
+
+                <!-- Replace with actual Instagram URL -->
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="social-link"
+                   data-track="instagram_click">
+                    Instagram ↗
+                </a>
+
+                <!-- Replace with actual Facebook URL -->
+                <a href="https://www.facebook.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="social-link"
+                   data-track="facebook_click">
+                    Facebook ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT SECTION
+    ========================= -->
+
+    <section class="contact" id="contact">
+
+        <div class="container contact-grid">
+
+            <div class="contact-info">
+
+                <div class="eyebrow">I'd love to hear from you</div>
+
+                <h2>Let's get in touch.</h2>
+
+                <p>
+                    Ready to book your next appointment?
+                    Have a question about my treatments?
+                    Send me an enquiry and I'll be in touch.
+                </p>
+
+                <div class="contact-detail">
+                    <strong>Location</strong>
+                    <span>Brisbane, Queensland</span>
+                </div>
+
+                <div class="contact-detail">
+                    <strong>Appointments</strong>
+                    <span>By appointment only</span>
+                </div>
+
+                <div class="contact-detail">
+                    <strong>Email</strong>
+                    <a href="mailto:hello@beautyroombyana.com.au"
+                       data-track="email_click">
+                        hello@beautyroombyana.com.au
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <strong>Phone</strong>
+                    <a href="tel:0400000000"
+                       data-track="phone_click">
+                        0400 000 000
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- Contact Form -->
+            <!-- Replace YOUR_FORM_ID with your Formspree form ID -->
+
+            <form
+                class="contact-form"
+                action="https://formspree.io/f/YOUR_FORM_ID"
+                method="POST"
+                id="contact-form">
+
+                <h3>Send an enquiry</h3>
+
+                <div class="form-group">
+                    <label for="name">Your name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Your name"
+                        autocomplete="name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Your email address"
+                        autocomplete="email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Your phone number"
+                        autocomplete="tel">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Tell me what treatment you're interested in..."
+                        required></textarea>
+                </div>
+
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New enquiry - The Beauty Room by Ana">
+
+                <button type="submit" class="btn">
+                    Send enquiry
+                </button>
+
+                <p class="form-message" id="form-message">
+                    I'll get back to you as soon as possible.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-logo">
+                The Beauty Room by Ana
+            </div>
+
+            <p>
+                A little time for you.
+            </p>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="year"></span>
+                    The Beauty Room by Ana.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        // Mobile navigation
+
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', function() {
+
+            const isOpen = navLinks.classList.toggle('active');
+
+            menuToggle.setAttribute('aria-expanded', isOpen);
+
+            menuToggle.textContent = isOpen ? '×' : '☰';
+
+        });
+
+        // Close mobile menu when a link is clicked
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+
+            link.addEventListener('click', function() {
+
+                navLinks.classList.remove('active');
+
+                menuToggle.setAttribute('aria-expanded', 'false');
+
+                menuToggle.textContent = '☰';
+
+            });
+
+        });
+
+        // Automatically update copyright year
+
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+
+
+        // Google Analytics click tracking
+        // Requires the Google Analytics code above to be activated.
+
+        document.querySelectorAll('[data-track]').forEach(element => {
+
+            element.addEventListener('click', function() {
+
+                const eventName = this.getAttribute('data-track');
+
+                if (typeof gtag === 'function') {
+
+                    gtag('event', eventName, {
+                        event_category: 'engagement',
+                        event_label: this.textContent.trim()
+                    });
+
+                }
+
+            });
+
+        });
+
+
+        // Contact form submission tracking
+
+        const contactForm = document.getElementById('contact-form');
+
+        contactForm.addEventListener('submit', function() {
+
+            if (typeof gtag === 'function') {
+
+                gtag('event', 'enquiry_form_submit', {
+                    event_category: 'engagement',
+                    event_label: 'Contact Form'
+                });
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
