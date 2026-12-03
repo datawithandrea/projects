@@ -1,1 +1,36 @@
 
+content:
+  - name: beauty_room
+    label: Beauty Room by Ana
+    type: file
+    path: beautyroombyana/content/settings.json
+    format: json
+    fields:
+      - name: business_name
+        label: Business name
+        type: string
+
+      - name: tagline
+        label: Tagline
+        type: string
+
+      - name: introduction
+        label: Introduction
+        type: text
+
+      - name: phone
+        label: Phone number
+        type: string
+
+      - name: email
+        label: Email address
+        type: string
+
+      - name: instagram
+        label: Instagram link
+        type: string
+
+      - name: facebook
+        label: Facebook link
+        type: string
+
